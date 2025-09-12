@@ -361,33 +361,3 @@
   (is-eq user CONTRACT_OWNER)
 )
 
-
-;; title: manufacturing-transparency-and-labor-monitoring
-;; version:
-;; summary:
-;; description:
-
-;; traits
-;;
-
-;; token definitions
-;;
-
-;; constants
-;;
-
-;; data vars
-;;
-
-;; data maps
-;;
-
-;; public functions
-;;
-
-;; read only functions
-;;
-
-;; private functions
-;;
-
